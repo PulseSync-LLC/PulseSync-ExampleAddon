@@ -154,9 +154,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pulsesync/addon-sdk@npm:0.22.0":
-  version: 0.22.0
-  resolution: "@pulsesync/addon-sdk@npm:0.22.0"
+"@pulsesync/addon-sdk@npm:0.23.0":
+  version: 0.23.0
+  resolution: "@pulsesync/addon-sdk@npm:0.23.0"
   dependencies:
     "@pulsesync/yamusic-types": "npm:^0.9.2"
   peerDependencies:
@@ -165,7 +165,7 @@ __metadata:
   peerDependenciesMeta:
     vite:
       optional: true
-  checksum: 10c0/1309852a86fe23eb0e60acbf13d383ed7af86926ef68b02dcd7e563d227768b8b56c2cbdb60af034a6d7f1e3db14c6c01df3f263839be578a9ee8133a47b8b92
+  checksum: 10c0/03e46597797afafa297b3a9e9f22c5d6fc108957becc0657b4852f08a0f151190fbe3f4cfb2a1b2b94b7482ad726887b661dc6a5183bce4b35571c7e6617ef2c
   languageName: node
   linkType: hard
 
@@ -883,7 +883,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "pulsesync-example-addon@workspace:."
   dependencies:
-    "@pulsesync/addon-sdk": "npm:0.22.0"
+    "@pulsesync/addon-sdk": "npm:0.23.0"
     "@types/node": "npm:26.6.12"
     "@types/react": "npm:19.3.4"
     "@vitejs/plugin-react": "npm:6.4.0"
